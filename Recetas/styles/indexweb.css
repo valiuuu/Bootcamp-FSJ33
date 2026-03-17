@@ -1,0 +1,69 @@
+html {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: solid black !important;
+}
+
+.background{
+    background-color: rgb(219, 200, 184) !important;
+}
+
+.container{
+    
+    background-color: white;
+    margin-top: 3em;
+    padding: 0.4em;
+    margin-left: 10em;
+    margin-right: 10em;
+    border-radius: 2em;
+    
+}
+.container .heading .imagen{
+    
+    display: flex;
+    width: 72vw;
+    margin-top: 2em;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 1em;
+}
+
+.container .main-container .title{
+    font-style: italic;
+    margin-left: 1em;
+}
+.container .main-container .description{
+
+    margin-left: 2em;
+
+}
+
+.container .container-prep{
+    background-color: pink;
+    padding: 0.1em;
+    margin-top: 2em;
+     margin-left: 2em;
+    margin-right: 2em;
+    border-radius: 0.2em;
+    
+}
+
+.container .container-prep .title-prep{
+    margin-left: 2em ;
+    font-size: large;
+}
+
+.container .container-prep ul{
+    margin-left: 0.2em;
+    margin-top: 0.1em;
+}
+
+.container .footer h3{
+    color: palevioletred;
+    font-size: large;
+    font-weight: bolder;
+    text-align: center;
+}

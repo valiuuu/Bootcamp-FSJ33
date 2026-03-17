@@ -1,0 +1,120 @@
+
+html{
+    margin: 0;
+    padding: 0;
+}
+:root{
+    --primary-color: #f54927;
+    --second-color: #0d42c9; 
+}
+
+body{
+    background-color: gray !important;
+    background-image: url(../assets/images/background-adare-restaurant.jpg);
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    
+    width: 70vw;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.container .heading {
+    height: 20vh;
+    
+}
+.container .heading .navigation {
+    display: flex;
+    justify-content: space-around;
+    width: 45vw;
+    margin-left: auto;
+    margin-right: auto; 
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 500;
+}
+/*otra forma de utilizar el hover
+/*.container .heading .navigation:hover{
+  text-shadow: 0.1em 0.0em var(--primary-color);
+  transition:all 0,4s;
+}
+*/
+
+.container .heading .navigation .nav-item {
+    margin-top: 1.0em;
+    font-size: 1.2em;
+    color: white;
+    text-decoration: none;
+    transition:all 0.4s;
+    
+    &:hover{
+        color: var(--primary-color);
+        scale: 1.1;
+        text-decoration: underline;
+    }
+
+}
+
+.container .main-container{
+    
+    margin-top: 0.1vh;
+
+}
+
+.container .main-container .main-text{
+    color: white;
+    font-size: 4em;
+    font-family: 'Playpen Sans Thai', cursive;
+    font-weight: 700;
+    transition:all 0.4s;
+}
+
+.container .main-container .main-text:hover{
+    text-shadow: 0.1em 0.0em var(--primary-color);
+    transition:all 0.4s;
+    &::after{
+        content:"😊";
+    }
+
+}
+
+.container .main-container .main-text::after{
+    content:"😮";
+}
+
+.container .main-container article{
+    max-width: 40vw;
+    margin: 0 auto;
+    
+}
+
+.container .main-container .main-p-text{
+    color: lightgray; 
+    font-size: 1.2em;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 600;
+
+}
+
+.container .main-container .main-p-text strong{
+    color: var(--primary-color) !important; 
+    text-shadow: var(--second-color);
+}
+
+.container .main-container .maps-container .maps{
+    margin: 2em  auto;
+    height: 40vh;
+    width: 50vw;
+
+}
+
+.container .footer h4{
+    color: white;
+    font-size: large;
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 700;
+}
